@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e88e5;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        nav {
+            background: #1565c0;
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #1e88e5;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            background: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #1e88e5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1565c0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kavana Parmesh</h1>
+    <p>Computer Science Student | Android Developer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a final year Computer Science student with interest in Android app development,
+            Firebase, and UI design. I enjoy building real-world applications and learning new technologies.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+        <ul>
+            <li>Java & Kotlin</li>
+            <li>Android Studio</li>
+            <li>Firebase (Auth, Firestore)</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>SQL & Room Database</li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Smart Budget Manager</h3>
+        <p>An Android app to track income and expenses using Firebase and Room database.</p>
+    </div>
+
+    <div class="card">
+        <h3>Virtual Try-On</h3>
+        <p>A project that allows users to preview outfits virtually.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: <strong>kavana@example.com</strong></p>
+        <p>LinkedIn: <strong>linkedin.com/in/kavana</strong></p>
+        <br>
+        <button onclick="showMessage()">Say Hello 👋</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Kavana Parmesh | All Rights Reserved</p>
+</footer>
+
+<script>
+    function showMessage() {
+        alert("Thank you for visiting my portfolio 😊");
+    }
+</script>
+
+</body>
+</html>
